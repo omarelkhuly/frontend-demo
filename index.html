@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UI System Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <h1 data-en="UI System Demo" data-ar="عرض نظام الواجهة">UI System Demo</h1>
+
+  <div class="controls">
+    <button id="langToggle">AR</button>
+    <button id="themeToggle">🌙</button>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- Buttons -->
+  <section class="card">
+    <h2 data-en="Buttons" data-ar="الأزرار">Buttons</h2>
+    <div class="btn-group">
+      <button class="btn btn-sm" data-en="Small" data-ar="صغير">Small</button>
+      <button class="btn btn-md" data-en="Medium" data-ar="متوسط">Medium</button>
+      <button class="btn btn-lg" data-en="Large" data-ar="كبير">Large</button>
+      <button class="btn btn-md" disabled data-en="Disabled" data-ar="معطل">Disabled</button>
+    </div>
+  </section>
+
+  <!-- Form Elements -->
+  <section class="card">
+    <h2 data-en="Form Elements" data-ar="عناصر الإدخال">Form Elements</h2>
+
+    <input type="text" data-en-placeholder="Your name" data-ar-placeholder="اسمك" placeholder="Your name">
+    <input type="email" data-en-placeholder="Your email" data-ar-placeholder="بريدك الإلكتروني" placeholder="Your email">
+
+    <select>
+      <option data-en="Select option" data-ar="اختر خيار">Select option</option>
+      <option data-en="Option 1" data-ar="الخيار 1">Option 1</option>
+      <option data-en="Option 2" data-ar="الخيار 2">Option 2</option>
+    </select>
+
+    <textarea rows="4" data-en-placeholder="Your message" data-ar-placeholder="رسالتك" placeholder="Your message"></textarea>
+
+    <div class="form-check">
+      <input type="checkbox" id="agree">
+      <label for="agree" data-en="I agree" data-ar="أوافق">I agree</label>
+    </div>
+
+    <div class="form-check">
+      <input type="radio" name="gender" id="male">
+      <label for="male" data-en="Male" data-ar="ذكر">Male</label>
+
+      <input type="radio" name="gender" id="female">
+      <label for="female" data-en="Female" data-ar="أنثى">Female</label>
+    </div>
+
+  </section>
+
+  <!-- Tooltip Example -->
+  <section class="card">
+    <h2 data-en="Tooltip" data-ar="تلميح">Tooltip</h2>
+    <button class="btn btn-md" data-tooltip-en="Click me for info" data-tooltip-ar="اضغط للمعلومات">Hover me</button>
+  </section>
+
+  <!-- Alert Example -->
+  <section class="card">
+    <h2 data-en="Alert Box" data-ar="رسالة تنبيه">Alert Box</h2>
+    <button class="btn btn-md" id="showAlert" data-en="Show Alert" data-ar="إظهار التنبيه">Show Alert</button>
+    <div id="alertBox" class="alert-box" style="display:none;" data-en="This is an alert!" data-ar="هذه رسالة تنبيه!"></div>
+  </section>
+
+</main>
+
+<script src="main.js"></script>
+</body>
+</html>
